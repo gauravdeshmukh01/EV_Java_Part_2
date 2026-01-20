@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="Day 4  19-01-2026">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/m2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/mycalc.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

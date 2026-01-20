@@ -1,0 +1,63 @@
+super ?
+
+1. "super" can be used to access parent class methods, variable and constructor.
+
+2. Can we use "this" and "super" in the same method ?  yes
+
+public void fun()
+{
+    this
+    super
+}
+
+we can call base class method and same class method in same method.
+
+if we call base class parameterized constructor using super(), it will not call base class default constructor itself.
+
+----------------------------------------------------
+
+
+instanceof
+----------
+Used to check whether an object belongs to a particular class or not.
+It works only with object references and classes (not with primitives).
+
+Array:
+------
+int[] a = new int[5];
+Array is also an object in Java.
+All arrays directly or indirectly extend the Object class.
+
+Object class:
+-------------
+Object class is the parent class of all the Java classes, by default.
+Every class in Java implicitly extends Object.
+
+class Jan_16_12_Der extends Jan_16_12_Base {
+}
+inheritance : is-a relationship
+
+Example:
+--------
+class Animal {
+}
+
+class Cat extends Animal {
+}
+Cat is an Animal (is-a relationship).
+
+Important points:
+-----------------
+1. instanceof returns true or false.
+2. instanceof works with inheritance.
+3. Child object is also an instance of Parent class.
+4. Every object is an instance of Object class.
+5. instanceof cannot be used with primitive data types.
+6. Arrays can be checked using instanceof Object.
+
+Example:
+--------
+Cat c = new Cat();
+c instanceof Cat      // true
+c instanceof Animal   // true
+c instanceof Object   // true
